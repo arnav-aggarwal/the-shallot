@@ -1,25 +1,9 @@
 {
-  "updatedAt": "2026-12-22T18:43:18.208Z",
+  "updatedAt": "2026-12-23T00:59:37.652Z",
   "articles": [
     {
-      "title": "Welcome To Zscaler Directory Authentication",
-      "slug": "welcome-to-zscaler-directory-authentication",
-      "neutral": {
-        "headline": "[Rewrite failed]",
-        "body": ""
-      },
-      "conservative": {
-        "headline": "[Rewrite failed]",
-        "body": ""
-      },
-      "progressive": {
-        "headline": "[Rewrite failed]",
-        "body": ""
-      }
-    },
-    {
-      "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible'",
-      "slug": "spacex-shares-land-in-kids-trump-accounts-just-incredible",
+      "title": "New heartworm treatment approach could help shelter dogs find homes faster",
+      "slug": "new-heartworm-treatment-approach-could-help-shelter-dogs-find-homes-faster",
       "neutral": {
         "headline": "[Rewrite failed]",
         "body": ""
@@ -50,8 +34,8 @@
       }
     },
     {
-      "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-      "slug": "netanyahu-tells-knesset-that-new-regime-spiked-massive-strike-on-iran-before-eisenkot-trump-meeting",
+      "title": "Boebert resigns immediately from Congress",
+      "slug": "boebert-resigns-immediately-from-congress",
       "neutral": {
         "headline": "[Rewrite failed]",
         "body": ""
@@ -66,8 +50,8 @@
       }
     },
     {
-      "title": "Farah Griffin: Turning Point USA event ‘a disgrace to the conservative movement’",
-      "slug": "farah-griffin-turning-point-usa-event-a-disgrace-to-the-conservative-movement",
+      "title": "Illinois school district defied dad's request over daughter's name, told staff to ignore him: lawsuit",
+      "slug": "illinois-school-district-defied-dad-s-request-over-daughter-s-name-told-staff-to-ignore-him-lawsuit",
       "neutral": {
         "headline": "[Rewrite failed]",
         "body": ""
@@ -82,8 +66,24 @@
       }
     },
     {
-      "title": "Klobuchar picks Morrison for her Senate seat",
-      "slug": "klobuchar-picks-morrison-for-her-senate-seat",
+      "title": "Nike terminates NBA Legend Kevin Durant's lifetime partnership in shocking move",
+      "slug": "nike-terminates-nba-legend-kevin-durant-s-lifetime-partnership-in-shocking-move",
+      "neutral": {
+        "headline": "[Rewrite failed]",
+        "body": ""
+      },
+      "conservative": {
+        "headline": "[Rewrite failed]",
+        "body": ""
+      },
+      "progressive": {
+        "headline": "[Rewrite failed]",
+        "body": ""
+      }
+    },
+    {
+      "title": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
+      "slug": "lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-of-colorado-s-reddest-districts",
       "neutral": {
         "headline": "[Rewrite failed]",
         "body": ""
